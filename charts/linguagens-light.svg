@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="284" viewBox="0 0 880 284" role="img">
+  <rect x="0.5" y="0.5" width="879.0" height="283.0" rx="10" fill="#F2F6F8" stroke="#D8E1E8"/>
+  <text x="24.0" y="34.0" fill="#10202B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="600">Linguagens</text>
+  <text x="24.0" y="52.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="400">bytes de código nos repositórios públicos</text>
+  <line x1="176" y1="103.0" x2="702" y2="103.0" stroke="#E1E9EE" stroke-width="1"/>
+  <rect x="176" y="91.0" width="526.0" height="12" rx="2" fill="#33566B" fill-opacity="0.8"/>
+  <text x="24.0" y="102.0" fill="#10202B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400">HTML</text>
+  <text x="782.0" y="102.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" text-anchor="end">54,2%</text>
+  <text x="856.0" y="102.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" text-anchor="end">45.460 B</text>
+  <line x1="176" y1="137.0" x2="702" y2="137.0" stroke="#E1E9EE" stroke-width="1"/>
+  <rect x="176" y="125.0" width="233.4" height="12" rx="2" fill="#33566B" fill-opacity="0.8"/>
+  <text x="24.0" y="136.0" fill="#10202B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400">Java</text>
+  <text x="782.0" y="136.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" text-anchor="end">24,0%</text>
+  <text x="856.0" y="136.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" text-anchor="end">20.170 B</text>
+  <line x1="176" y1="171.0" x2="702" y2="171.0" stroke="#E1E9EE" stroke-width="1"/>
+  <rect x="176" y="159.0" width="137.0" height="12" rx="2" fill="#33566B" fill-opacity="0.8"/>
+  <text x="24.0" y="170.0" fill="#10202B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="400">CSS</text>
+  <text x="782.0" y="170.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="400" text-anchor="end">14,1%</text>
+  <text x="856.0" y="170.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" text-anchor="end">11.842 B</text>
+  <line x1="176" y1="205.0" x2="702" y2="205.0" stroke="#E1E9EE" stroke-width="1"/>
+  <rect x="176" y="193.0" width="74.8" height="12" rx="2" fill="#C77E1A" fill-opacity="1"/>
+  <text x="24.0" y="204.0" fill="#10202B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11.5" font-weight="600">Python</text>
+  <text x="782.0" y="204.0" fill="#10202B" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" text-anchor="end">7,7%</text>
+  <text x="856.0" y="204.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" text-anchor="end">6.467 B</text>
+  <line x1="24" y1="242.0" x2="856" y2="242.0" stroke="#E1E9EE" stroke-width="1"/>
+  <text x="24.0" y="263.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400">O peso de HTML/CSS vem dos projetos de curso de 2021-22. O código recente é Python.</text>
+  <text x="856.0" y="263.0" fill="#5C7383" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="400" text-anchor="end">total 83.939 B</text>
+</svg>

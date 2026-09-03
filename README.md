@@ -7,7 +7,6 @@
 Meu dia a dia é bem colado em dados: modelagem, consultas pesadas e automação de rotinas.
 
 ![GitHub followers](https://img.shields.io/github/followers/felipefaro7?style=for-the-badge&logo=github&labelColor=181717&color=0A66C2)
-![Profile views](https://komarev.com/ghpvc/?username=felipefaro7&style=for-the-badge&color=0A66C2&label=VISITAS)
 
 </div>
 
@@ -96,16 +95,23 @@ Maior projeto de front-end: e-commerce fictício de camisas de time, com **wiref
 
 ---
 
-## 📊 Estatísticas
+## 📊 Panorama
 
 <div align="center">
 
-![Perfil](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=felipefaro7&theme=tokyonight)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipefaro7/felipefaro7/main/charts/trajetoria-dark.svg">
+  <img alt="Trajetória por fase: HTML/CSS nos projetos de curso de 2021-22, Java na UERJ em 2024, Python em 2025. 8 repositórios com código, 4 vazios." src="https://raw.githubusercontent.com/felipefaro7/felipefaro7/main/charts/trajetoria-light.svg" width="880">
+</picture>
 
-![Linguagens por repositório](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=felipefaro7&theme=tokyonight)
-![Linguagens por commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=felipefaro7&theme=tokyonight)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/felipefaro7/felipefaro7/main/charts/linguagens-dark.svg">
+  <img alt="Bytes de código por linguagem: HTML 54,2%, Java 24,0%, CSS 14,1%, Python 7,7%. Total 83.939 bytes." src="https://raw.githubusercontent.com/felipefaro7/felipefaro7/main/charts/linguagens-light.svg" width="880">
+</picture>
 
 </div>
+
+<sub>Gráficos gerados por [`tools/gen_charts.py`](tools/gen_charts.py) a partir da API pública do GitHub — arquivos no próprio repo, sem depender de serviço de terceiros. Rode o script para atualizar os números.</sub>
 
 ---
 
