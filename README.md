@@ -11,22 +11,22 @@ Estudante de Ciência da Computação na UERJ. Aberto a novas oportunidades.
 ## 🧭 Sobre
 
 ```text
-Trabalho     : sistemas para clientes do setor público
-Foco         : banco de dados relacional, performance e automação
-Formação     : graduação em andamento na UERJ
-Estudando    : arquitetura de sistemas distribuídos
+Atuação    : full stack — front-end, APIs REST e processamento assíncrono
+Stack      : TypeScript, Node.js/NestJS, React/Next.js, SQL Server
+Formação   : Ciência da Computação (UERJ) — em andamento
+Interesses : arquitetura de sistemas, containers e IA aplicada
 ```
 
-**No que trabalho hoje**
+**No que trabalho**
 
-- **SQL Server** — modelagem, tuning de queries, rotinas de carga e manutenção
-- **Python** — ETL e extração de dados (`pdfplumber`, `pandas`)
-- **Sistemas distribuídos** — filas produtor/consumidor, locks distribuídos com Redis
+- **Back-end** — APIs REST com Node.js/NestJS, modelagem e consultas em SQL Server
+- **Front-end** — telas em React/Next.js com TypeScript
+- **Assíncrono & infra** — filas e workers, deploy em containers (Docker)
 
-**Estudando agora**
+**Também gosto de**
 
-- Arquitetura de sistemas distribuídos
-- Boas práticas de performance em banco relacional
+- Migração de sistemas legados para stacks web modernas
+- IA aplicada a produtos
 
 ---
 
