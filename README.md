@@ -1,16 +1,10 @@
-<div align="center">
-
-**🔗 [Portfólio](https://felipefaro7.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/felipe-faro/)**
-
 # Olá, eu sou o Felipe 👋
 
-**Desenvolvedor** em uma empresa de software focada no **setor público** · Graduação em andamento na **UERJ**
+**Desenvolvedor Full Stack** — TypeScript, Node.js/NestJS, React/Next.js e SQL Server.
 
-Meu dia a dia é bem colado em dados: modelagem, consultas pesadas e automação de rotinas.
+Trabalho de ponta a ponta: da criação de telas e APIs REST ao processamento assíncrono e deploy em containers. Já atuei na migração de um sistema legado de folha de pagamento do setor público para uma stack web moderna, e também gosto de IA aplicada.
 
-![GitHub followers](https://img.shields.io/github/followers/felipefaro7?style=for-the-badge&logo=github&labelColor=181717&color=0A66C2)
-
-</div>
+Estudante de Ciência da Computação na UERJ. Aberto a novas oportunidades.
 
 ---
 
@@ -121,9 +115,10 @@ Maior projeto de front-end: e-commerce fictício de camisas de time, com **wiref
 
 ### 📬 Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-faro-331297307/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-faro/)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:felipefaro.prog@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/felipefaro7)
+[![Portfólio](https://img.shields.io/badge/Portf%C3%B3lio-0969DA?style=for-the-badge&logo=githubpages&logoColor=white)](https://felipefaro7.github.io/portfolio/)
 
 <sub>💡 Boa parte do que eu escrevo no trabalho — SQL Server, filas, Redis — está em repositórios privados.</sub>
 
