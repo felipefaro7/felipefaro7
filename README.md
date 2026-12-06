@@ -1,3 +1,9 @@
+<div align="center">
+
+**🔗 [Portfólio](https://felipefaro7.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/felipe-faro/) · [GitHub](https://github.com/felipefaro7)**
+
+</div>
+
 # Olá, eu sou o Felipe 👋
 
 **Desenvolvedor Full Stack** — TypeScript, Node.js/NestJS, React/Next.js e SQL Server.
