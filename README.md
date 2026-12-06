@@ -1,5 +1,7 @@
 <div align="center">
 
+**🔗 [Portfólio](https://felipefaro7.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/felipe-faro/)**
+
 # Olá, eu sou o Felipe 👋
 
 **Desenvolvedor** em uma empresa de software focada no **setor público** · Graduação em andamento na **UERJ**
